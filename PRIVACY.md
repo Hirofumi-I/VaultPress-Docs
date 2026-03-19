@@ -18,7 +18,12 @@ VaultPress（以下「本アプリ」）は、ユーザーのプライバシー�
 
 **4. お問い合わせ**
 本プライバシーポリシーに関するご質問やお問い合わせは、以下の連絡先までお願いいたします。
-[あなたのメールアドレス または X(Twitter)のアカウントURL 等]
+[h-inoue@met-architect.com]
+
+**5.プライバシーポリシーの変更**
+プライバシーポリシーの変更 本ポリシーの内容は、事前の通知なく変更されることがあります。変更後のプライバシーポリシーは、本ページに掲載された時点から効力を生じるものとします。
+
+制定日：2026年3月20日
 
 ---
 
@@ -38,4 +43,9 @@ The App does not include any third-party analytics tools, tracking software, or 
 
 **4. Contact Information**
 If you have any questions or concerns about this Privacy Policy, please contact us at:
-[Your Email Address or X(Twitter) profile URL]
+[h-inoue@met-architect.com]
+
+**5. Changes to This Privacy Policy**
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes.
+
+Effective Date: March 17, 2026
