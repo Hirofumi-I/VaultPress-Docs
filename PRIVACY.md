@@ -48,4 +48,4 @@ If you have any questions or concerns about this Privacy Policy, please contact 
 **5. Changes to This Privacy Policy**
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes.
 
-Effective Date: March 17, 2026
+Effective Date: March 20, 2026
